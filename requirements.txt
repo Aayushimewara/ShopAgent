@@ -1,0 +1,8 @@
+langchain>=1.0
+langchain-core
+langchain-groq
+langgraph
+python-dotenv
+pydantic>=2
+streamlit
+pytest

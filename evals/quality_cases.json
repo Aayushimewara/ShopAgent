@@ -1,0 +1,22 @@
+[
+  {"id": "organic_honey_under_20_rating", "query": "I want to buy organic honey with price under $20 and rating above 4.5.",
+   "truth": {"query": "honey", "max_price": 20, "is_organic": true, "min_rating": 4.5}},
+  {"id": "organic_honey_under_20", "query": "organic honey under $20",
+   "truth": {"query": "honey", "max_price": 20, "is_organic": true}},
+  {"id": "non_organic_oil", "query": "show me non-organic oil",
+   "truth": {"query": "oil", "is_organic": false}},
+  {"id": "coffee_under_16", "query": "any coffee under $16?",
+   "truth": {"query": "coffee", "max_price": 16}},
+  {"id": "organic_snacks", "query": "organic snacks please",
+   "truth": {"query": "snacks", "is_organic": true}},
+  {"id": "tea", "query": "I'd like some tea",
+   "truth": {"query": "tea"}},
+  {"id": "dairy_alt_under_4", "query": "organic milk alternatives under $4.50",
+   "truth": {"query": "milk", "max_price": 4.5, "is_organic": true}},
+  {"id": "single_result", "query": "organic manuka honey",
+   "truth": {"query": "manuka", "is_organic": true}},
+  {"id": "high_rating_oats", "query": "oats with rating above 4",
+   "truth": {"query": "oats", "min_rating": 4}},
+  {"id": "no_results", "query": "organic honey under $5",
+   "truth": {"query": "honey", "max_price": 5, "is_organic": true}}
+]
